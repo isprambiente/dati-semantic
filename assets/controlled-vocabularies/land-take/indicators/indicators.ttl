@@ -335,6 +335,26 @@
     skos:prefLabel "Consumed_land_in_300-1000m_from_shoreline_in_%"@en,
         "Consumato_in_300-1000m_costa_[%]"@it .
 
+<https://w3id.org/italia/env/vocab/land-take/indicators/cfotov1> a skos:Concept ;
+    dcterms:identifier "CFOTOV1" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/cfotov> ;
+    skos:definition "Consumed land by ground-mounted photovoltaic systems [ha]"@en,
+        "Superficie di suolo consumato a causa degli impianti fotovoltaici a terra [ha]"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/cfotov1> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Consumed_land_by_ground-mounted_photovoltaic_systems_[ha]"@en,
+        "Suolo_consumato_da_fotovoltaico_a_terra_[ha]"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/cfotov2> a skos:Concept ;
+    dcterms:identifier "CFOTOV2" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/cfotov> ;
+    skos:definition "Increase of consumed land up by ground-mounted photovoltaic installations compared with the previous period, excluding land restored [ha]"@en,
+        "Incremento di suolo consumato a causa degli impianti fotovoltaici a terra rispetto al periodo precedente al lordo delle rinaturalizzazioni [ha]"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/cfotov2> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Consumed_increase_by_photovoltaic_systems_[ha]"@en,
+        "Incremento_consumato_da_fotovoltaico_[ha]"@it .
+
 <https://w3id.org/italia/env/vocab/land-take/indicators/clammi1> a skos:Concept ;
     dcterms:identifier "CLAMMI1" ;
     skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/clammi> ;
@@ -374,6 +394,136 @@
     skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
     skos:prefLabel "POP_"@en,
         "POP_"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/cover1> a skos:Concept ;
+    dcterms:identifier "COVER1" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/cover> ;
+    skos:definition "Vegetation area in rural areas more than 500m from urban areas"@en,
+        "Superficie della vegetazione in aree rurali oltre i 500m dalla aree urbane "@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/cover1> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "superficie_vegetazione_aree_rurali_oltre_500m_aree_urbane_[ha]"@en,
+        "superficie_vegetazione_aree_rurali_oltre_500m_aree_urbane_[ha]"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/cover10> a skos:Concept ;
+    dcterms:identifier "COVER10" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/cover> ;
+    skos:definition "Total vegetation area within the administrative boundary"@en,
+        "Superficie totale della vegetazione nel limite amministrativo"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/cover10> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Superficie_totale_vegetazione_[ha] "@en,
+        "Superficie_totale_vegetazione_[ha] "@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/cover11> a skos:Concept ;
+    dcterms:identifier "COVER11" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/cover> ;
+    skos:definition "Total area of urban and suburban zones within the administrative boundary"@en,
+        "Superficie totale della aree urbane e suburbane nel limite amministrativo"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/cover11> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Superficie_totale_aree_urbane_suburbane_[ha] "@en,
+        "Superficie_totale_aree_urbane_suburbane_[ha] "@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/cover12> a skos:Concept ;
+    dcterms:identifier "COVER12" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/cover> ;
+    skos:definition "Vegetated area relative to urban area"@en,
+        "Superficie vegetata su superficie urbanizzata"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/cover12> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Superficie_vegetata_su_superficie_urbanizzata_[%]"@en,
+        "Superficie_vegetata_su_superficie_urbanizzata_[%]"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/cover13> a skos:Concept ;
+    dcterms:identifier "COVER13" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/cover> ;
+    skos:definition "Incidence of green areas"@en,
+        "Incidenza delle aree verdi"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/cover13> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Incidenza_aree_verdi_[%]"@en,
+        "Incidenza_aree_verdi_[%]"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/cover2> a skos:Concept ;
+    dcterms:identifier "COVER2" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/cover> ;
+    skos:definition "Vegetation area in rural areas within 500m of urban and suburban areas"@en,
+        "Superficie della vegetazione in aree rurali entro i 500m dalla aree urbane e suburbane"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/cover2> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "superficie_vegetazione_aree_rurali_entro_500m_aree_urbane_[ha]"@en,
+        "superficie_vegetazione_aree_rurali_entro_500m_aree_urbane_[ha]"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/cover3> a skos:Concept ;
+    dcterms:identifier "COVER3" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/cover> ;
+    skos:definition "Vegetation area in suburban areas"@en,
+        "Superficie della vegetazione in aree suburbane"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/cover3> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "superficie_vegetazione_aree_suburbane_[ha]"@en,
+        "superficie_vegetazione_aree_suburbane_[ha]"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/cover4> a skos:Concept ;
+    dcterms:identifier "COVER4" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/cover> ;
+    skos:definition "Vegetation area in urban areas"@en,
+        "Superficie della vegetazione in aree urbane"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/cover4> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "superficie_vegetazione_aree_urbane_[ha]"@en,
+        "superficie_vegetazione_aree_urbane_[ha]"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/cover5> a skos:Concept ;
+    dcterms:identifier "COVER5" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/cover> ;
+    skos:definition "Area of rural zones more than 500m from urban and suburban areas"@en,
+        "Superficie aree rurali oltre i 500m dalla aree urbane e suburbane"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/cover5> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "superficie_aree_rurali_oltre_500m_ aree_urbane_suburbane_[ha]"@en,
+        "superficie_aree_rurali_oltre_500m_ aree_urbane_suburbane_[ha]"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/cover6> a skos:Concept ;
+    dcterms:identifier "COVER6" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/cover> ;
+    skos:definition "Area of rural zones within 500m of urban and suburban areas"@en,
+        "Superficie aree rurali entro i 500m dalla aree urbane e suburbane"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/cover6> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "superficie_aree_rurali_entro_500m_ aree_urbane_suburbane_[ha]"@en,
+        "superficie_aree_rurali_entro_500m_ aree_urbane_suburbane_[ha]"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/cover7> a skos:Concept ;
+    dcterms:identifier "COVER7" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/cover> ;
+    skos:definition "Area of suburban zones"@en,
+        "Superficie aree suburbane"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/cover7> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Superficie_aree_suburbane_[ha]"@en,
+        "Superficie [ha] aree suburbane"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/cover8> a skos:Concept ;
+    dcterms:identifier "COVER8" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/cover> ;
+    skos:definition "Area of urban zones"@en,
+        "Superficie aree urbane"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/cover8> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Superficie_aree_urbane_[ha]"@en,
+        "Superficie [ha] aree urbane"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/cover9> a skos:Concept ;
+    dcterms:identifier "COVER9" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/cover> ;
+    skos:definition "Percentage of green areas within 500m of urban and suburban areas"@en,
+        "Percentuale di superfici verdi entro 500m dalle aree urbane e suburbane"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/cover9> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Percentuale [%] superfici verdi entro 500m dalle aree urbane e suburbane"@en,
+        "Percentuale [%] superfici verdi entro 500m dalle aree urbane e suburbane"@it .
 
 <https://w3id.org/italia/env/vocab/land-take/indicators/csismi1> a skos:Concept ;
     dcterms:identifier "CSISMI1" ;
@@ -485,6 +635,66 @@
     skos:prefLabel "Restoration_[ha]"@en,
         "Rinaturalizzazioni_[ha]"@it .
 
+<https://w3id.org/italia/env/vocab/land-take/indicators/csuolo14> a skos:Concept ;
+    dcterms:identifier "CSUOLO14" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/csuolo> ;
+    skos:definition "Increase in consumed land up compared with the previous period, excluding areas covered by ground-mounted photovoltaic installations [ha]"@en,
+        "Incremento di suolo consumato rispetto al periodo precedente al netto delle superfici coperte da impianti fotovoltaici a terra [ha]"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/csuolo14> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Consumed_land_increase_excluding_surface_of_photovoltaic_systems_[ha]"@en,
+        "Incremento_consumato_netto_fotovoltaico_[ha]"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/csuolo15> a skos:Concept ;
+    dcterms:identifier "CSUOLO15" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/csuolo> ;
+    skos:definition "Increase in the consumed land compared with the previous period, excluding renaturalised areas and those occupied by ground-mounted photovoltaic installations [ha]"@en,
+        "Incremento di suolo consumato rispetto al periodo precedente al lordo delle rinaturalizzazioni e al netto delle superfici coperte da impianti fotovoltaici a terra [ha]"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/csuolo15> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Gross_consumed_land_increase_excluding_surface_of_photovoltaic_systems_[ha]"@en,
+        "Incremento_lordo_consumato_netto_fotovoltaico_[ha]"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/csuolo16> a skos:Concept ;
+    dcterms:identifier "CSUOLO16" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/csuolo> ;
+    skos:definition "Increase in reversible consumed land, excluding ground-mounted photovoltaic installations, compared with the previous period [ha]"@en,
+        "Incremento di suolo consumato reversibile, al netto degli impianti fotovoltaici a terra rispetto al periodo precedente [ha]"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/csuolo16> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Reversible_consumed_increase_excluding_photovoltaic_systems_[ha]"@en,
+        "Incremento_consumato_reversibile_netto_fotovoltaico_[ha]"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/csuolo17> a skos:Concept ;
+    dcterms:identifier "CSUOLO17" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/csuolo> ;
+    skos:definition "Natural land affected by human activities not classified as land consumption (artificial water bodies, roundabouts and junctions, unpaved greenhouses, bridges and viaducts on non-artificial ground, temporary alteration or removal of soil where restoration is completed within the current year) [ha]"@en,
+        "Superfici naturali interessate da interventi antropici non considerati consumo di suolo (corpi idrici artificiali, rotonde e svincoli, serre  non pavimentate, ponti e viadotti su suolo non artificiale, artificializzazione o rimozione temporanee del suolo con ripristino completato entro l'anno corrente) [ha]"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/csuolo17> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Natural_land_affected_by_human_activities [ha]"@en,
+        "Superfici_naturali_interessate_da_interventi_antropici_[ha]"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/csuolo18> a skos:Concept ;
+    dcterms:identifier "CSUOLO18" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/csuolo> ;
+    skos:definition "Increase, compared with the previous period, in the natural land affected by human activities not classified as land take (artificial water bodies, roundabouts and slip roads, unpaved greenhouses, bridges and viaducts on non-artificial ground, temporary alteration or removal of soil where restoration is completed within the current year) [ha]"@en,
+        "Incremento,  rispetto al periodo precedente, delle superfici naturali interessate da interventi antropici non considerati consumo di suolo (corpi idrici artificiali, rotonde e svoncoli, serre  non pavimentate, ponti e viadotti su suolo non artificiale, artificializzazione o rimozione temporanee del suolo con ripristino completato entro l'anno corrente) [ha]"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/csuolo18> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Natural_land_increase_affected_by_human_activities [ha]"@en,
+        "Incremento_superfici_naturali_interessate_da_interventi_antropici_[ha]"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/csuolo19> a skos:Concept ;
+    dcterms:identifier "CSUOLO19" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/csuolo> ;
+    skos:definition "Net increase of permanent consumed land in hectares"@en,
+        "Incremento netto di suolo consumato permanente rispetto al periodo precedente"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/csuolo19> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Permanent_consumed_net_increase_[ha]"@en,
+        "Incremento_netto_consumato_permanente_[ha]"@it .
+
 <https://w3id.org/italia/env/vocab/land-take/indicators/csuolo2> a skos:Concept ;
     dcterms:identifier "CSUOLO2" ;
     skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/csuolo> ;
@@ -494,6 +704,16 @@
     skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
     skos:prefLabel "Not_consumed_land"@en,
         "Suolo_non_consumato_[ha]"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/csuolo20> a skos:Concept ;
+    dcterms:identifier "CSUOLO20" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/csuolo> ;
+    skos:definition "Net increase of reversible consumed land in hectares"@en,
+        "Incremento netto di suolo consumato reversibile rispetto al periodo precedente"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/csuolo20> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Reversible_consumed_net_increase_[ha]"@en,
+        "Incremento_netto_consumato_reversibile_[ha]"@it .
 
 <https://w3id.org/italia/env/vocab/land-take/indicators/csuolo4> a skos:Concept ;
     dcterms:identifier "CSUOLO4" ;
@@ -534,6 +754,146 @@
     skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
     skos:prefLabel "Consumed_density_[m2/ha]"@en,
         "Densita_consumo_[m2/ha]"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/csuolox111> a skos:Concept ;
+    dcterms:identifier "CSUOLOX111" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/csuolo> ;
+    skos:definition "Increase of consumed land for the class 111. Edifici, fabbricati"@en,
+        "Incremento di suolo consumato rispetto al periodo precedente per la classe 111. Edifici, fabbricati"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/csuolox111> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Increase_of_consumed_land_for_the_class_111_ha"@en,
+        "Incremento_consumato_classe_111_ha"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/csuolox112> a skos:Concept ;
+    dcterms:identifier "CSUOLOX112" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/csuolo> ;
+    skos:definition "Increase of consumed land for the class 112. Strade pavimentate"@en,
+        "Incremento di suolo consumato rispetto al periodo precedente per la classe 112. Strade pavimentate"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/csuolox112> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Increase_of_consumed_land_for_the_class_112_ha"@en,
+        "Incremento_consumato_classe_112_ha"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/csuolox113> a skos:Concept ;
+    dcterms:identifier "CSUOLOX113" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/csuolo> ;
+    skos:definition "Increase of consumed land for the class 113. Sede ferroviaria "@en,
+        "Incremento di suolo consumato rispetto al periodo precedente per la classe 113. Sede ferroviaria "@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/csuolox113> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Increase_of_consumed_land_for_the_class_113_ha"@en,
+        "Incremento_consumato_classe_113_ha"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/csuolox114> a skos:Concept ;
+    dcterms:identifier "CSUOLOX114" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/csuolo> ;
+    skos:definition "Increase of consumed land for the class 114. Aeroporti (piste e aree di movimentazione impermeabili/pavimentate)"@en,
+        "Incremento di suolo consumato rispetto al periodo precedente per la classe 114. Aeroporti (piste e aree di movimentazione impermeabili/pavimentate)"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/csuolox114> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Increase_of_consumed_land_for_the_class_114_ha"@en,
+        "Incremento_consumato_classe_114_ha"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/csuolox115> a skos:Concept ;
+    dcterms:identifier "CSUOLOX115" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/csuolo> ;
+    skos:definition "Increase of consumed land for the class 115. Porti (banchine e aree di movimentazione impermeabili/pavimentate)"@en,
+        "Incremento di suolo consumato rispetto al periodo precedente per la classe 115. Porti (banchine e aree di movimentazione impermeabili/pavimentate)"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/csuolox115> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Increase_of_consumed_land_for_the_class_115_ha"@en,
+        "Incremento_consumato_classe_115_ha"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/csuolox116> a skos:Concept ;
+    dcterms:identifier "CSUOLOX116" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/csuolo> ;
+    skos:definition "Increase of consumed land for the class 116. Altre aree impermeabili/pavimentate non edificate (piazzali, parcheggi, cortili, campi sportivi, etc.)"@en,
+        "Incremento di suolo consumato rispetto al periodo precedente per la classe 116. Altre aree impermeabili/pavimentate non edificate (piazzali, parcheggi, cortili, campi sportivi, etc.)"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/csuolox116> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Increase_of_consumed_land_for_the_class_116_ha"@en,
+        "Incremento_consumato_classe_116_ha"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/csuolox117> a skos:Concept ;
+    dcterms:identifier "CSUOLOX117" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/csuolo> ;
+    skos:definition "Increase of consumed land for the class 117. Serre permanenti pavimentate"@en,
+        "Incremento di suolo consumato rispetto al periodo precedente per la classe 117. Serre permanenti pavimentate"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/csuolox117> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Increase_of_consumed_land_for_the_class_117_ha"@en,
+        "Incremento_consumato_classe_117_ha"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/csuolox118> a skos:Concept ;
+    dcterms:identifier "CSUOLOX118" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/csuolo> ;
+    skos:definition "Increase of consumed land for the class 118. Discariche"@en,
+        "Incremento di suolo consumato rispetto al periodo precedente per la classe 118. Discariche"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/csuolox118> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Increase_of_consumed_land_for_the_class_118_ha"@en,
+        "Incremento_consumato_classe_118_ha"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/csuolox121> a skos:Concept ;
+    dcterms:identifier "CSUOLOX121" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/csuolo> ;
+    skos:definition "Increase of consumed land for the class 121. Strade non pavimentate"@en,
+        "Incremento di suolo consumato rispetto al periodo precedente per la classe 121. Strade non pavimentate"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/csuolox121> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Increase_of_consumed_land_for_the_class_121_ha"@en,
+        "Incremento_consumato_classe_121_ha"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/csuolox122> a skos:Concept ;
+    dcterms:identifier "CSUOLOX122" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/csuolo> ;
+    skos:definition "Increase of consumed land for the class 122. Cantieri e altre aree in terra battuta (piazzali, parcheggi, cortili, campi sportivi, depositi permanenti di materiale, etc.)"@en,
+        "Incremento di suolo consumato rispetto al periodo precedente per la classe 122. Cantieri e altre aree in terra battuta (piazzali, parcheggi, cortili, campi sportivi, depositi permanenti di materiale, etc.)"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/csuolox122> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Increase_of_consumed_land_for_the_class_122_ha"@en,
+        "Incremento_consumato_classe_122_ha"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/csuolox123> a skos:Concept ;
+    dcterms:identifier "CSUOLOX123" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/csuolo> ;
+    skos:definition "Increase of consumed land for the class 123. Aree estrattive non rinaturalizzate"@en,
+        "Incremento di suolo consumato rispetto al periodo precedente per la classe 123. Aree estrattive non rinaturalizzate"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/csuolox123> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Increase_of_consumed_land_for_the_class_123_ha"@en,
+        "Incremento_consumato_classe_123_ha"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/csuolox124> a skos:Concept ;
+    dcterms:identifier "CSUOLOX124" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/csuolo> ;
+    skos:definition "Increase of consumed land for the class 124. Cave in falda"@en,
+        "Incremento di suolo consumato rispetto al periodo precedente per la classe 124. Cave in falda"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/csuolox124> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Increase_of_consumed_land_for_the_class_124_ha"@en,
+        "Incremento_consumato_classe_124_ha"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/csuolox125> a skos:Concept ;
+    dcterms:identifier "CSUOLOX125" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/csuolo> ;
+    skos:definition "Increase of consumed land for the class 125. Impianti fotovoltaici a terra (alta densità)"@en,
+        "Incremento di suolo consumato rispetto al periodo precedente per la classe 125. Impianti fotovoltaici a terra (alta densità)"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/csuolox125> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Increase_of_consumed_land_for_the_class_125_ha"@en,
+        "Incremento_consumato_classe_125_ha"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/csuolox126> a skos:Concept ;
+    dcterms:identifier "CSUOLOX126" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/csuolo> ;
+    skos:definition "Increase of consumed land for the class 126. Altre coperture artificiali non connesse alle attività agricole la cui rimozione ripristini le condizioni iniziali del suolo"@en,
+        "Incremento di suolo consumato rispetto al periodo precedente per la classe 126. Altre coperture artificiali non connesse alle attività agricole la cui rimozione ripristini le condizioni iniziali del suolo"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/csuolox126> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Increase_of_consumed_land_for_the_class_126_ha"@en,
+        "Incremento_consumato_classe_126_ha"@it .
 
 <https://w3id.org/italia/env/vocab/land-take/indicators/diseco1> a skos:Concept ;
     dcterms:identifier "DISECO1" ;
@@ -985,6 +1345,26 @@
     skos:prefLabel "Ratio_consumed_land_population_2012_2018"@en,
         "Rapporto_suolo_consumato_popolazione"@it .
 
+<https://w3id.org/italia/env/vocab/land-take/indicators/sfotovbd1> a skos:Concept ;
+    dcterms:identifier "SFOTOVBD1" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/sfotovbd> ;
+    skos:definition "Land of low-density ground-mounted photovoltaic systems [ha]"@en,
+        "Superficie degli impianti fotovoltaici a terra a bassa densità [ha]"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/sfotovbd1> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Low-density_photovoltaic_land_[ha]"@en,
+        "Superficie_fotovoltaico_bassa_densità_[ha]"@it .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/sfotovbd2> a skos:Concept ;
+    dcterms:identifier "SFOTOVBD2" ;
+    skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/sfotovbd> ;
+    skos:definition "Increase in the surface of low-density ground-mounted photovoltaic installations compared with the previous period [ha]"@en,
+        "Incremento della superficie degli impianti fotovoltaici a terra a bassa densità rispetto al periodo precedente [ha]"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/sfotovbd2> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Consumed_land_increase_by_low_density_photovoltaic_systems_[ha]"@en,
+        "Incremento_consumato_da_fotovoltaico_bassa_densità_[ha]"@it .
+
 <https://w3id.org/italia/env/vocab/land-take/indicators/vinpae1> a skos:Concept ;
     dcterms:identifier "VINPAE1" ;
     skos:broader <https://w3id.org/italia/env/vocab/land-take/indicators/vinpae> ;
@@ -1116,6 +1496,26 @@
         "Consumo di suolo in aree protette"@it ;
     skos:topConceptOf <https://w3id.org/italia/env/vocab/land-take/indicators> .
 
+<https://w3id.org/italia/env/vocab/land-take/indicators/cfotov> a skos:Concept ;
+    dcterms:identifier "CFOTOV" ;
+    skos:definition "Land consumption by ground-mounted photovoltaic systems"@en,
+        "Consumo di suolo da fotovoltaico a terra"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/cfotov> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Land consumption by ground-mounted photovoltaic systems"@en,
+        "Consumo di suolo da fotovoltaico a terra"@it ;
+    skos:topConceptOf <https://w3id.org/italia/env/vocab/land-take/indicators> .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/sfotovbd> a skos:Concept ;
+    dcterms:identifier "SFOTOVBD" ;
+    skos:definition "Land consumption by ground-mounted photovoltaic systems"@en,
+        "Fotovoltaico a terra a bassa densità"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/sfotovbd> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Land consumption by ground-mounted photovoltaic systems"@en,
+        "Fotovoltaico a terra a bassa densità"@it ;
+    skos:topConceptOf <https://w3id.org/italia/env/vocab/land-take/indicators> .
+
 <https://w3id.org/italia/env/vocab/land-take/indicators/vinpae> a skos:Concept ;
     dcterms:identifier "VINPAE" ;
     skos:definition "Landscape assets"@en,
@@ -1186,16 +1586,6 @@
         "Consumo di suolo nelle aree a pericolosità idraulica"@it ;
     skos:topConceptOf <https://w3id.org/italia/env/vocab/land-take/indicators> .
 
-<https://w3id.org/italia/env/vocab/land-take/indicators/csuolo> a skos:Concept ;
-    dcterms:identifier "CSUOLO" ;
-    skos:definition "land consumption"@en,
-        "Consumo di suolo"@it ;
-    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/csuolo> ;
-    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
-    skos:prefLabel "land consumption"@en,
-        "Consumo di suolo"@it ;
-    skos:topConceptOf <https://w3id.org/italia/env/vocab/land-take/indicators> .
-
 <https://w3id.org/italia/env/vocab/land-take/indicators/ccoste> a skos:Concept ;
     dcterms:identifier "CCOSTE" ;
     skos:definition "land consumption in coastal areas"@en,
@@ -1214,6 +1604,16 @@
     skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
     skos:prefLabel "Effective land consumption and ecological interference"@en,
         "Consumo di suolo effettivo e disturbo ecologico"@it ;
+    skos:topConceptOf <https://w3id.org/italia/env/vocab/land-take/indicators> .
+
+<https://w3id.org/italia/env/vocab/land-take/indicators/cover> a skos:Concept ;
+    dcterms:identifier "COVER" ;
+    skos:definition "Land cover"@en,
+        "Copertura del suolo"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/cover> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "Land cover"@en,
+        "Copertura del suolo"@it ;
     skos:topConceptOf <https://w3id.org/italia/env/vocab/land-take/indicators> .
 
 <https://w3id.org/italia/env/vocab/land-take/indicators/caltim> a skos:Concept ;
@@ -1236,6 +1636,16 @@
         "Consumo di suolo nelle aree a pericolosità frane"@it ;
     skos:topConceptOf <https://w3id.org/italia/env/vocab/land-take/indicators> .
 
+<https://w3id.org/italia/env/vocab/land-take/indicators/csuolo> a skos:Concept ;
+    dcterms:identifier "CSUOLO" ;
+    skos:definition "land consumption"@en,
+        "Consumo di suolo"@it ;
+    skos:exactMatch <https://w3id.org/italia/env/ld/soilc/parameter/csuolo> ;
+    skos:inScheme <https://w3id.org/italia/env/vocab/land-take/indicators> ;
+    skos:prefLabel "land consumption"@en,
+        "Consumo di suolo"@it ;
+    skos:topConceptOf <https://w3id.org/italia/env/vocab/land-take/indicators> .
+
 <https://w3id.org/italia/env/vocab/land-take/indicators> a dcatapit:Dataset,
         skos:ConceptScheme,
         adms:Asset,
@@ -1251,7 +1661,7 @@
     dcterms:issued "2023-03-03"^^xsd:date ;
     dcterms:language <http://publications.europa.eu/resource/authority/language/ENG>,
         <http://publications.europa.eu/resource/authority/language/ITA> ;
-    dcterms:modified "2026-04-01"^^xsd:date ;
+    dcterms:modified "2026-12-30"^^xsd:date ;
     dcterms:publisher <https://w3id.org/italia/env/ld/common/organisation/001> ;
     dcterms:rightsHolder <https://w3id.org/italia/env/ld/common/organisation/001> ;
     dcterms:subject <http://eurovoc.europa.eu/4630> ;
@@ -1261,13 +1671,15 @@
     xkos:numberOfLevels "2" ;
     rdfs:comment "Vocabulary of land take indicators (e.g. Land take in %, Land take in flood hazard zones, ...)"@en,
         "Vocabolario degli indicatori di consumo suolo (es. Percentuale di suolo consumato, Superficie di suolo non consumato in aree a pericolosità idraulica, ...)"@it ;
-    owl:versionInfo "Version 0.3 - updated in April 2026 - Updated Indicators."@en,
-        "Versione 0.3 - aggiornata a aprile 2026 - Aggiornati indicatori."@it ;
+    owl:versionInfo "Version 0.4 - updated in December 2026 - Updated Indicators."@en,
+        "Versione 0.4 - aggiornata a dicembre 2026 - Aggiornati indicatori."@it ;
     skos:hasTopConcept <https://w3id.org/italia/env/vocab/land-take/indicators/caltim>,
         <https://w3id.org/italia/env/vocab/land-take/indicators/careep>,
         <https://w3id.org/italia/env/vocab/land-take/indicators/ccidri>,
         <https://w3id.org/italia/env/vocab/land-take/indicators/ccoste>,
+        <https://w3id.org/italia/env/vocab/land-take/indicators/cfotov>,
         <https://w3id.org/italia/env/vocab/land-take/indicators/clammi>,
+        <https://w3id.org/italia/env/vocab/land-take/indicators/cover>,
         <https://w3id.org/italia/env/vocab/land-take/indicators/csismi>,
         <https://w3id.org/italia/env/vocab/land-take/indicators/csuolo>,
         <https://w3id.org/italia/env/vocab/land-take/indicators/diseco>,
@@ -1276,6 +1688,7 @@
         <https://w3id.org/italia/env/vocab/land-take/indicators/pfrane>,
         <https://w3id.org/italia/env/vocab/land-take/indicators/pidrau>,
         <https://w3id.org/italia/env/vocab/land-take/indicators/sdg>,
+        <https://w3id.org/italia/env/vocab/land-take/indicators/sfotovbd>,
         <https://w3id.org/italia/env/vocab/land-take/indicators/vinpae> ;
     adms:representationTechnique <http://purl.org/adms/representationtechnique/SKOS> ;
     dcat:contactPoint <https://w3id.org/italia/env/ld/common/organization/001-LD> ;
